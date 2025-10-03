@@ -5,8 +5,8 @@
 
 [node name="Main" type="Node"]
 
-[node name="player" parent="." instance=ExtResource("1_0xm2m")]
-position = Vector2(202, 105)
+[node name="Fase 1" type="Node" parent="."]
 
-[node name="Mob" parent="." instance=ExtResource("2_h2yge")]
-position = Vector2(20, 95)
+[node name="Mob" parent="Fase 1" instance=ExtResource("2_h2yge")]
+
+[node name="Player" parent="Fase 1" instance=ExtResource("1_0xm2m")]

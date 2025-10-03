@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://b5j7ud8k1pbs3"]
+
+[node name="scene" type="Node2D"]
+
+[node name="TileMap" type="TileMap" parent="."]
+format = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TileMap"]

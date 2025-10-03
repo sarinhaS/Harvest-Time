@@ -1,7 +1,5 @@
 extends Area2D
 
-signal hit
-
 @export var speed = 250 # How fast the player will move (pixels/sec).
 var screen_size # Size of the game window
 
@@ -20,7 +18,7 @@ func _process(delta):# coordenadas
 
 	if velocity.length() > 0:
 		velocity = velocity.normalized() * speed
-		$AnimatedSprite2D.play()
+		$AnimatedSprite2D.play('walk')
 	else:
 		$AnimatedSprite2D.stop()
 		
